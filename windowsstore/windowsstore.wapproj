@@ -56,7 +56,7 @@
     <DefaultLanguage>en-US</DefaultLanguage>
     <AppxPackageSigningEnabled>True</AppxPackageSigningEnabled>
     <NoWarn>$(NoWarn);NU1702</NoWarn>
-    <PackageCertificateThumbprint>04C2465FDD93C0F72DB0F6F3550C24C29FA2AE35</PackageCertificateThumbprint>
+    <PackageCertificateThumbprint>FC63511156AAD36B3A3F8BD6C1312821BFD9181C</PackageCertificateThumbprint>
     <EntryPointProjectUniqueName>..\src\MinimalImageViewer.vcxproj</EntryPointProjectUniqueName>
     <GenerateAppInstallerFile>False</GenerateAppInstallerFile>
     <AppxPackageSigningTimestampDigestAlgorithm>SHA256</AppxPackageSigningTimestampDigestAlgorithm>
